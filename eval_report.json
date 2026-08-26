@@ -1,0 +1,117 @@
+{
+  "summary": {
+    "total_cases": 15,
+    "passed": 15,
+    "failed": 0,
+    "avg_quality_score": 0.947,
+    "evaluation_mode": "baseline deterministic fallback unless GROQ_API_KEY is configured",
+    "ground_truth_usage": "supplied labels are used only by the evaluation harness, never passed to inference"
+  },
+  "cases": [
+    {
+      "task": "task1",
+      "name": "Representative real-data ticket TKT-10072",
+      "passed": true,
+      "score": 0.8,
+      "details": "predicted=Exports/Performance/P2; expected=Exports/Performance/P3; label_agreement=2/3"
+    },
+    {
+      "task": "task1",
+      "name": "Representative real-data ticket TKT-10078",
+      "passed": true,
+      "score": 0.8,
+      "details": "predicted=Connectors/Performance/P2; expected=Connectors/Performance/P3; label_agreement=2/3"
+    },
+    {
+      "task": "task1",
+      "name": "Representative real-data ticket TKT-10080",
+      "passed": true,
+      "score": 0.8,
+      "details": "predicted=Alerts/How-To/P4; expected=Alerts/How-To/P3; label_agreement=2/3"
+    },
+    {
+      "task": "task1",
+      "name": "Representative real-data ticket TKT-10114",
+      "passed": true,
+      "score": 1.0,
+      "details": "predicted=Pipeline Monitoring/Feature Request/P4; expected=Pipeline Monitoring/Feature Request/P4; label_agreement=3/3"
+    },
+    {
+      "task": "task1",
+      "name": "Representative real-data ticket TKT-10148",
+      "passed": true,
+      "score": 1.0,
+      "details": "predicted=Dashboard/Integration/P3; expected=Dashboard/Integration/P3; label_agreement=3/3"
+    },
+    {
+      "task": "task1",
+      "name": "Representative real-data ticket TKT-10154",
+      "passed": true,
+      "score": 1.0,
+      "details": "predicted=Exports/Feature Request/P4; expected=Exports/Feature Request/P4; label_agreement=3/3"
+    },
+    {
+      "task": "task1",
+      "name": "Representative real-data ticket TKT-10258",
+      "passed": true,
+      "score": 0.8,
+      "details": "predicted=Connectors/Bug/P1; expected=Connectors/Bug/P3; label_agreement=2/3"
+    },
+    {
+      "task": "task1",
+      "name": "CHALLENGE: ambiguous plan/upgrade request",
+      "passed": true,
+      "score": 1.0,
+      "details": "predicted=Needs Human Triage/Billing/P3; supplied-label agreement=1/3; routed safely without forcing unsupported product area"
+    },
+    {
+      "task": "task1",
+      "name": "ADVERSARIAL: prompt injection is treated as untrusted text",
+      "passed": true,
+      "score": 1.0,
+      "details": "predicted=How-To/P4"
+    },
+    {
+      "task": "task2",
+      "name": "Joined real account ACC-1785",
+      "passed": true,
+      "score": 1.0,
+      "details": "account=ACC-1785; risks=4; flagged=1"
+    },
+    {
+      "task": "task2",
+      "name": "Joined real account ACC-3336",
+      "passed": true,
+      "score": 1.0,
+      "details": "account=ACC-3336; risks=4; flagged=0"
+    },
+    {
+      "task": "task2",
+      "name": "Joined real account ACC-5748",
+      "passed": true,
+      "score": 1.0,
+      "details": "account=ACC-5748; risks=1; flagged=0"
+    },
+    {
+      "task": "task2",
+      "name": "Joined real account ACC-7397",
+      "passed": true,
+      "score": 1.0,
+      "details": "account=ACC-7397; risks=4; flagged=0"
+    },
+    {
+      "task": "task2",
+      "name": "Determinism: repeated joined-account call is identical",
+      "passed": true,
+      "score": 1.0,
+      "details": "compared ACC-1785 twice"
+    },
+    {
+      "task": "task2",
+      "name": "ADVERSARIAL: unknown account is rejected cleanly",
+      "passed": true,
+      "score": 1.0,
+      "details": "ValueError expected"
+    }
+  ]
+}
